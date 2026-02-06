@@ -1,0 +1,10 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme with ActionBar -->
+    <style name="Base.Theme.ListyCityLab3" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        <!-- Customize your colors if needed -->
+        <!-- <item name="colorPrimary">@color/my_primary</item> -->
+    </style>
+
+    <!-- App theme inherits from Base -->
+    <style name="Theme.ListyCityLab3" parent="Base.Theme.ListyCityLab3" />
+</resources>
